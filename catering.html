@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catering & Private Hire — TruckBites</title><meta name="description" content="Book TruckBites trucks for weddings, offices and parties — packages and instant estimator.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="catering">
+
+<section class="hero" style="padding:40px 0 30px"><div class="wrap hero-grid">
+ <div><span class="eyebrow">Private hire</span><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Bring the trucks to you</h1>
+ <p class="lead">Weddings, office lunches, birthdays, film sets. Pick a package, size it up with the estimator, and we'll confirm within one working day.</p>
+ <div class="stats" style="grid-template-columns:repeat(3,1fr)"><div><b>340+</b><span>events fed</span></div><div><b>30–2k</b><span>guests</span></div><div><b>4.9★</b><span>event rating</span></div></div></div>
+ <div class="hero-img"><img src="images/761854.jpg" alt="Friends sharing TruckBites street food at an event" style="height:360px">
+ <span class="sticker" style="top:16px;left:16px">From $14 / guest</span></div>
+</div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Packages</span><h2>Pick your row</h2></div>
+ <p>Every package includes the truck(s), crew, servingware and cleanup. Dietary mixes covered as standard.</p></div>
+ <div class="grid g3" id="pkgGrid"></div>
+ <div class="grid g2" style="margin-top:30px;align-items:start">
+  <form class="panel" id="caterForm"><h3 style="margin-top:0">Book your date</h3>
+   <div class="field"><label>Your name</label><input id="caterName" placeholder="Full name"></div>
+   <div class="grid g2" style="gap:12px;margin-top:12px">
+    <div class="field"><label>Email</label><input id="caterEmail" type="email" placeholder="you@example.com"></div>
+    <div class="field"><label>Phone</label><input id="caterPhone" type="tel" placeholder="+1 555 000 1234"></div></div>
+   <div class="grid g2" style="gap:12px;margin-top:12px">
+    <div class="field"><label>Event date</label><input id="caterDate" type="date"></div>
+    <div class="field"><label>Venue / postcode</label><input id="caterVenue" placeholder="Where do we park?"></div></div>
+   <div class="field" style="margin-top:12px"><label>Notes — occasion, dietary needs, timings</label>
+   <textarea id="caterNotes" rows="3" placeholder="Summer wedding, 20 vegetarian guests, service from 6pm…"></textarea></div>
+   <p class="err" id="caterErr"></p>
+   <button class="btn wide" type="submit" style="margin-top:12px">Request booking</button>
+   <p class="small muted" style="text-align:center">No deposit to enquire. 25% deposit confirms the date.</p>
+  </form>
+  <div class="panel"><h3 style="margin-top:0">Instant estimator</h3>
+   <div class="field"><label>Guests</label><input id="guests" type="number" min="10" max="2000" value="80"></div>
+   <div class="field" style="margin-top:12px"><label>Distance from Depot Square (miles)</label><input id="miles" type="number" min="0" max="300" value="8"></div>
+   <h3 style="margin:18px 0 4px">Add-ons <span class="small muted">(per guest)</span></h3>
+   <div id="caterExtras">
+    <label class="checkline"><input type="checkbox" data-cost="4"><span style="flex:1">Dessert course</span><b>+$4.00</b></label>
+    <label class="checkline"><input type="checkbox" data-cost="3"><span style="flex:1">Drinks station</span><b>+$3.00</b></label>
+    <label class="checkline"><input type="checkbox" data-cost="5"><span style="flex:1">Late-night second service</span><b>+$5.00</b></label>
+    <label class="checkline"><input type="checkbox" data-cost="2"><span style="flex:1">Festoon lighting &amp; seating</span><b>+$2.00</b></label>
+   </div>
+   <div id="estimate" style="margin-top:16px"></div>
+  </div>
+ </div>
+ <div id="caterDone" style="margin-top:24px"></div>
+</div></section>
+<script src="app.js"></script></body></html>

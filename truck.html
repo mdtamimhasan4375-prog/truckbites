@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Truck — TruckBites</title><meta name="description" content="Truck details, today's stop, weekly schedule and menu.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="truck">
+
+<section class="hero" style="padding:42px 0 36px"><div class="wrap" id="truckHero"></div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">This week</span><h2>Where we'll be</h2></div>
+ <p>Same truck, new corner most days. Set a nearby alert and we'll tell you when we're close.</p></div>
+ <div class="panel" style="overflow-x:auto" id="truckWeek"></div>
+ <p style="margin-top:18px"><a class="btn mustard" href="schedule.html">All trucks' schedule + alerts</a></p>
+</div></section>
+<section class="block" style="background:var(--cream)"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">From the hatch</span><h2>On this truck</h2></div>
+ <a class="btn" href="menu.html">Full collective menu</a></div>
+ <div class="grid g3" id="truckMenu"></div></div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Word on the street</span><h2>Regulars say</h2></div></div>
+ <div class="grid g2" id="truckReviews"></div></div></section>
+<script src="app.js"></script></body></html>

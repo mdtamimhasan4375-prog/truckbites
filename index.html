@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Food Trucks, Found Fast — TruckBites</title><meta name="description" content="TruckBites — eight food trucks, live locations, order-ahead pickup and catering.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+
+<section class="hero"><div class="wrap hero-grid">
+ <div><span class="eyebrow">★ 4.8 from 15,000+ reviews · 8 trucks</span>
+ <h1>Great food.<br>New corner<br>every day.</h1>
+ <p class="lead">Eight independent food trucks roaming the city — brisket, tacos, ramen, wood-fired pizza and more. See who's parked near you right now, order ahead, and walk straight past the queue.</p>
+ <div class="hero-cta"><a class="btn" href="trucks.html">📍 Find a truck now</a><a class="btn ghost" href="menu.html">See the menu</a></div>
+ <div class="stats"><div><b>8</b><span>trucks</span></div><div><b>24</b><span>dishes</span></div><div><b>~9m</b><span>avg queue</span></div><div><b>8th</b><span>main free</span></div></div>
+ <p id="nextStop" style="margin-top:20px;font-weight:700"></p></div>
+ <div style="position:relative"><div class="hero-img"><img src="images/2983101.jpg" alt="Burger and fries fresh off the TruckBites grill"></div>
+ <span class="sticker" style="bottom:26px;left:-10px">🎟️ FIRSTBITE = 20% off</span></div>
+</div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Right now</span><h2>Parked &amp; serving today</h2></div>
+ <p>Live stops and hours for today. Tap a truck for its full week, menu and directions.</p></div>
+ <div class="grid g4" id="todayStrip"></div>
+ <p style="margin-top:22px"><a class="btn mustard" href="schedule.html">Full weekly schedule</a></p>
+</div></section>
+<section class="block" style="background:var(--cream)"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Queue favourites</span><h2>Most-ordered this week</h2></div>
+ <a class="btn" href="menu.html">Full menu — 24 dishes</a></div>
+ <div class="grid g4" id="bestGrid"></div></div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">The fleet</span><h2>Meet the trucks</h2></div>
+ <p>Every truck is owner-operated, every recipe is theirs. Eight cuisines, one stamp card.</p></div>
+ <div class="grid g4" id="homeTrucks"></div>
+ <p style="margin-top:22px"><a class="btn ghost" href="trucks.html">All 8 trucks + map</a></p>
+</div></section>
+<section class="block"><div class="wrap"><div class="banner">
+ <div><h2>Weddings, offices &amp; street parties</h2><p style="margin:0;max-width:540px">Book one truck or the whole row. Packages from $14 per guest with a live estimator — no phone tag.</p></div>
+ <a class="btn mustard" href="catering.html">Plan catering</a></div></div></section>
+<section class="block"><div class="wrap">
+ <div class="grid g3">
+  <div class="panel"><div class="review-stars">★★★★★</div><p>“Ordered from my desk, walked down, name called as I arrived. The brisket plate is unreal.”</p><b>Maya R.</b> <span class="muted">· Depot Square regular</span></div>
+  <div class="panel"><div class="review-stars">★★★★★</div><p>“The nearby alert caught Casa Rodante two streets away. Best Tuesday lunch in months.”</p><b>Daniel K.</b> <span class="muted">· Civic Centre</span></div>
+  <div class="panel"><div class="review-stars">★★★★★</div><p>“Two trucks catered our wedding. Guests are still talking about the midnight pastrami.”</p><b>Priya &amp; Tom</b> <span class="muted">· Married in June</span></div>
+ </div>
+ <div class="panel" style="margin-top:26px;text-align:center"><h2>Never miss your truck</h2>
+ <p class="muted">One ping when a truck parks near you, plus first dibs on Night Market Fridays. No spam, just lunch.</p>
+ <form id="newsForm" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:540px;margin:18px auto 0">
+ <input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:220px">
+ <button class="btn" type="submit">Alert me</button></form>
+ <p class="err" id="newsErr">Please enter a valid email address.</p></div>
+</div></section>
+<script src="app.js"></script></body></html>

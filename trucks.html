@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a Truck — TruckBites</title><meta name="description" content="Live food truck locator — map, open-now filter, distance, queue times and directions.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="trucks">
+
+<section class="hero" style="padding:40px 0 30px"><div class="wrap">
+ <span class="eyebrow">Live locator</span><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Find your truck</h1>
+ <p class="lead">Tap a pin on the street map, or filter by cuisine, distance and who's serving right now.</p></div></section>
+<section class="block" style="padding-top:34px"><div class="wrap">
+ <div class="filters">
+  <div class="field" style="flex:1;min-width:200px"><label>Search</label><input id="truckSearch" placeholder="Truck, cuisine or place…"></div>
+  <div class="field"><label>Cuisine</label><select id="cuisineSel"></select></div>
+  <div class="field"><label>Max distance · <span id="distVal">3.0 km</span></label><input id="distRange" type="range" min="0.5" max="3" step="0.1" value="3"></div>
+  <div class="field"><label>Sort by</label><select id="truckSort"><option value="distance">Nearest first</option><option value="rating">Top rated</option><option value="wait">Shortest queue</option></select></div>
+  <label class="checkline" style="border:none;padding-bottom:2px"><input type="checkbox" id="openToggle"><b>Open now only</b></label>
+ </div>
+ <div class="mapbox" id="mapBox"></div>
+ <div id="pinCard" style="margin:18px 0"></div>
+ <div class="row" style="margin:10px 0 18px"><h2 style="margin:0">The fleet</h2><span class="badge mustard" id="truckCount"></span></div>
+ <div class="grid g3" id="truckGrid"></div>
+</div></section>
+<script src="app.js"></script></body></html>

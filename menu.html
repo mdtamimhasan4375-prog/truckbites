@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu — TruckBites</title><meta name="description" content="24 dishes across eight trucks — search, dietary and spice filters, order ahead.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="menu">
+
+<section class="hero" style="padding:40px 0 30px"><div class="wrap">
+ <span class="eyebrow">24 dishes · 8 trucks</span><h1 style="font-size:clamp(2.4rem,6vw,4rem)">The menu board</h1>
+ <p class="lead">Everything the fleet is cooking today. Filter by diet, heat and price — order ahead and skip the queue.</p></div></section>
+<section class="block" style="padding-top:34px"><div class="wrap">
+ <div id="catChips" style="display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px"></div>
+ <div class="filters">
+  <div class="field" style="flex:1;min-width:190px"><label>Search dishes</label><input id="menuSearch" placeholder="Tacos, ramen, brownie…"></div>
+  <div class="field"><label>Truck</label><select id="menuTruck"></select></div>
+  <div class="field"><label>Dietary</label><select id="dietSel"><option>Any diet</option><option>Vegetarian</option><option>Vegan</option><option>Halal</option><option>Gluten-free options</option></select></div>
+  <div class="field"><label>Heat</label><select id="spiceSel"><option>Any heat</option><option>No heat</option><option>Mild+</option><option>Hot only</option></select></div>
+  <div class="field"><label>Max price · <span id="priceVal">$17.00</span></label><input id="priceRange" type="range" min="4" max="17" step="0.5" value="17"></div>
+  <div class="field"><label>Sort by</label><select id="menuSort"><option value="popular">Most ordered</option><option value="rating">Top rated</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></div>
+ </div>
+ <div class="row" style="margin-bottom:16px"><span class="badge mustard" id="menuCount"></span>
+ <span class="small muted">🎟️ FIRSTBITE = 20% off · TRUCK10 = 10% · CREW15 = 15%</span></div>
+ <div class="grid g4" id="menuGrid"></div>
+</div></section>
+<script src="app.js"></script></body></html>

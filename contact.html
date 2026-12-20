@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — TruckBites</title><meta name="description" content="Talk to the TruckBites crew — bookings, feedback, pitches and press.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+
+<section class="block" style="padding-top:38px"><div class="wrap">
+ <span class="eyebrow">Say hello</span><h1 style="font-size:clamp(2.4rem,6vw,3.8rem)">Contact the crew</h1>
+ <div class="grid g2" style="align-items:start;margin-top:24px">
+  <div>
+   <div class="grid g2" style="gap:14px">
+    <div class="kpi"><b>📞</b><span class="muted small">Call us<br><a href="tel:+15550142200" style="text-decoration:underline"><b>+1 (555) 014-2200</b></a></span></div>
+    <div class="kpi"><b>✉️</b><span class="muted small">Email<br><a href="mailto:hello@truckbites.example" style="text-decoration:underline"><b>hello@truckbites.example</b></a></span></div>
+    <div class="kpi"><b>🕙</b><span class="muted small">Office hours<br><b>Mon–Fri, 9am–5pm</b></span></div>
+    <div class="kpi"><b>📍</b><span class="muted small">Commissary<br><b>14 Depot Yard, Old Depot</b></span></div>
+   </div>
+   <img src="images/844833.jpg" alt="The Old Depot streets where TruckBites started" style="margin-top:20px;border:3px solid var(--ink);border-radius:16px;height:280px;width:100%;object-fit:cover;box-shadow:6px 6px 0 var(--tomato)">
+   <p class="muted small">Catering enquiries get a same-day reply on weekdays. For a truck outside your office or a pitch at your festival, choose “Pitch / partnership”.</p>
+  </div>
+  <form class="panel" id="contactForm"><h3 style="margin-top:0">Send a message</h3>
+   <div class="field"><label>Name</label><input id="ctName" placeholder="Your name"></div>
+   <div class="field" style="margin-top:12px"><label>Email</label><input id="ctEmail" type="email" placeholder="you@example.com"></div>
+   <div class="field" style="margin-top:12px"><label>Topic</label><select id="ctTopic">
+    <option>General question</option><option>Catering &amp; private hire</option><option>Order feedback</option>
+    <option>Pitch / partnership</option><option>Press</option><option>Join the collective</option></select></div>
+   <div class="field" style="margin-top:12px"><label>Message</label><textarea id="ctMsg" rows="5" placeholder="Tell us what's cooking…"></textarea></div>
+   <p class="err" id="ctErr"></p>
+   <button class="btn wide" type="submit" style="margin-top:12px">Send message</button>
+   <div id="ctDone"></div>
+  </form>
+ </div>
+</div></section>
+<script src="app.js"></script></body></html>
